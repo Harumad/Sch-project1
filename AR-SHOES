@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>CozaStore</title>
+</head>
+<body class="p-15 bg-white overflow-x-hidden">
+   
+        <header class="bg-white flex w-full fixed top-0 right-0 z-50">
+        <div class="max-w-7x1 mx-auto relative flex items-center justify-between px-4 sm:p-6 lg:px-8 py-4">
+
+                <div class="text-left transform -translate-x-60 sm:-translate-x-39 relative">
+                    <span class="text-2xl sm:text-3xl font-bold ">AR -</span>
+                    <span class="text-xl sm:text-2xl">SHOES</span>
+                </div>
+          
+              
+             
+             <nav class=" hidden md:flex items-center gap-4 text-sm ml-8 ">
+                
+                    <a href="#">HOME</a>
+                    <a href="#">PRODUCTS</a>
+                    <a href="#">ABOUT US</a>
+                    <a href="#">STORE</a>
+                    <a href="#">BLOG</a>
+             </nav>
+
+
+                <div class="flex items-center space-x-8 text-sm ml-8 transform translate-x-60 sm:translate-x-39">
+                    <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <a href="#"><i class="fa-solid fa-house "></i></a>
+                    <a href="#"><i class="fa-regular fa-user"></i></a>
+                </div>
+        </div>     
+        </header>
+
+
+<div class="grid">
+
+    <div class="mt-15">
+    <p class="font-bold text-1xl px-[6rem] -pl-2 tranform translate-y-10 ">AIR FORCE</p>
+    </div>
+
+    <span class="h-10 mt-10 relative tracking-wide whitespace-nowrap z-10">
+    <h1 class="text-4xl font-bold px-[6rem]">LOW RETRO</h1>
+    </span>
+
+</div>
+
+
+<div class="grid">     
+<div class="px-[6rem] mt-2 mb-8">
+    <p class="text-gray  text-1xl tracking-wide">
+        Step into a realm where style meets substance,<br>
+        and every step writes a new story. At AR-SHOES,<br> 
+        we believe that your footwear is a reflection of your<br>
+        individuality, your passion, and your journey.
+    </p>
+
+    <div class="transform translate-y-25 absolute z-10 px-6 ">
+        <a href="#" class="text-xl text-white font-semibold rounded-md 
+        w-8 px-4 py-4 bg-gray-700">Add to Cart</a>
+    </div>
+    
+
+<div class="flex">
+    <div class="relative transform translate-y-10">
+    <img  src="/shoe6.jpg" class="w-150 h-110">
+    </div>
+
+
+
+<div class="grid mt-8 tranform -translate-x-29">
+    <div class="flex ">
+    <p class="-rotate-90 translate-y-50 font-serif text-ml whitespace-nowrap -mt-10 font-bold text-gray-700">SUSTAINABLE STYLISH AND SIMPLY IRRESISTIBLE<br>
+                           That’s why you’ll love your new kicks.</p>
+</div>
+
+    <div class="grid gap-10 item-start transform translate-x-96 pl-15 ">
+        <a href="#" class="text-xl font-semibold text-gray-800 hover:underline">Shoes</a>
+        <a href="#" class="text-xl font-semibold text-gray-800 hover:underline">Bags</a>
+        <a href="#" class="text-xl font-semibold text-gray-800 hover:underline">Accessories</a>
+        <a href="#" class="text-xl font-semibold text-gray-800 hover:underline">Support</a>
+    </div>
+</div>
+</div>
+</div>
+
+
+<!-- second section -->
+
+<div class="grid mt-4 relative">
+    <div class="flex mt-10 ">
+    <p class="tranform translate-x-24 translate-y-10 text-4xl font-bold">SUSTAINABILITY</p>
+    <p class=" mt-4 translate-y-20 -translate-x-46 tracking-wide whitespace-nowrap">Walk with purpose. Many of our sneakers embrace eco-friendly <br>
+       materials and resource-efficient practices because fashion <br>
+        should be as conscientious as it is stylish.</p>
+
+        <div class="-transform -translate-x-15 -mt-10">
+            <img src="/shoe3.jpeg"  class="w-150 h-110">
+        </div>
+        </div>
+
+
+    <div class="transform translate-y-62 absolute px-25">
+        <a href="#" class="text-xl text-white font-semibold rounded-md 
+        w-8 px-4 py-4 bg-gray-700 ">Explore More</a>
+    </div>
+</div>
+
+</div>
+</div>
+
+<!-- third section -->
+
+<div class="grid mt-4 relative">
+    
+
+<div class="flex mt-10 ">
+
+     <div class="-transform -translate-x-15 -mt-10">
+            <img src="/shoe5.jpg"  class="w-150 h-110">
+        </div>
+
+
+    <div class="grid mt-4 relative">
+    <p class="mx-20  -translate-y-5 text-4xl font-bold">COMMUNITY</p>
+    <p class=" -mt-20 -translate-y-20 transform translate-x-20 -translate-x-46 tracking-wide whitespace-nowrap">Walk with purpose. Many of our sneakers embrace <br>
+        eco-friendly materials and sustainable production because <br>
+        fashion should be as conscientious as it is stylish.</p>
+
+
+    <div class="transform translate-y-60 absolute px-20 -mt-15">
+        <a href="#" class="text-xl text-white font-semibold rounded-md 
+        w-8 px-4 py-4 bg-gray-700 tracking-wide ">Explore More</a>
+    </div>
+    </div>
+        
+</div>
+</div>
+
+<!-- Stats Section -->
+
+<div class="grid grid-cols-3 gap-2">
+    <div class="transform translate-x-30 tracking-wide">
+        <div class="flex gap-5">
+        <p ><span class="text-5xl font-semibold">50</span><sup class="sm align-super text-sm font-semibold">+</sup></p>
+        <p class="bg-gray-300 w-1 h-15 transform translate-y-4 mx-40"></p>
+        </div>
+        <p class="transform -translate-y-1 text-gray-400 font-serif">Brands</p>
+    </div>
+
+
+    <div class="transform translate-x-15">
+        <div class="grid gap-5">
+        <p class=""><span class="text-5xl font-semibold">100</span><sup class="sm align-super text-sm font-semibold">+</sup></p>
+        <p class="transform -translate-y-4 mx-1 text-gray-400 font-serif">Products</p>
+        </div>
+    </div>
+
+
+    <div>
+        <div class="flex gap-5">
+        <p class="bg-gray-300 w-1 h-15 transform translate-y-4 -translate-x-40"></p>
+        <p class="transform -translate-x-8"><span class="text-5xl font-semibold ">1 million</span><sup class="sm align-super text-sm font-semibold">+</sup></p>
+        </div>
+        <p class="transform -translate-y-1 text-gray-400 font-serif">Happy Customers</p>
+    </div>
+    
+</div>
+
+
+<!-- Features Product Section -->
+
+<div class="mt-10 mb-5 flex justify-center text-4xl font-bold">FEATURES PRODUCT</div>
+
+<div class="flex justify-between mt-10 mb-5 ">
+    <p class="border w-45 tracking-wide whitespace-nowrap h-10 rounded  border-gray-400 text-center py-2 transform translate-x-25">Nike Air Force 1</p>
+    <p class="border w-45 tracking-wide whitespace-nowrap h-10 rounded border-gray-400 border-l-2 text-center py-2 transform translate-x-15">Adidas Ultraboost</p>
+    <p class="border w-45 tracking-wide whitespace-nowrap h-10 rounded border-gray-400 border-l-2 text-center py-2 transform translate-x-10">Puma RS-X3 Puzzle</p>
+    <p class="border w-45 tracking-wide whitespace-nowrap h-10 rounded border-gray-400 border-l-2 tranform translate-x-1 text-center py-2">Skechers D'Lites</p>
+     <p class="border w-45 tracking-wide whitespace-nowrap h-10 rounded border-gray-400 border-l-2 text-center py-2 transform -translate-x-10">Under Armour Phantom</p>
+</div>
+
+
+<div class="flex justify-between mt-10 mb-5">
+    <p class="border w-45 tracking-wide whitespace-nowrap h-10 rounded border-gray-400 text-center py-2 translate-x-35 -mt-5 mx-15 ">Vans Old Skool</p>
+    <p class="border w-45 tracking-wide whitespace-nowrap h-10 rounded border-gray-400 border-l-2 text-center py-2 transform -translate-x-2  -mt-5">ASICS Gel-Lyte III</p>
+    <p class="border w-45 tracking-wide whitespace-nowrap h-10 rounded border-gray-400 border-l-2 text-center py-2 transform -translate-x-10 -mt-5 ">Jordan Retro 4</p>
+    <p class="border w-45 tracking-wide whitespace-nowrap h-10 rounded border-gray-400 border-l-2 text-center py-2 transform -translate-x-25 -mt-5 ">Fila Disruptor II</p>
+  
+</div>
+
+
+<div class="flex justify-between mt-10 mb-5">
+    <p class="border w-45 tracking-wide whitespace-nowrap h-10 rounded border-gray-400 border-l-2 text-center py-2 transform translate-x-75 -mt-5">Yeezy Boost 350 V2</p>
+    <p class="border w-45 tracking-wide whitespace-nowrap h-10 rounded border-gray-400 border-l-2 text-center py-2 transform translate-x-10 -mt-5">Crocs Classic Clog</p>
+    <p class="border w-45 tracking-wide whitespace-nowrap h-10 rounded border-gray-400 border-l-2 text-center py-2 transform -translate-x-60 -mt-5">Converse Chuck Taylor</p>
+</div>
+
+
+
+   <div class="py-15 mt-5 flex gap-10 px-5 ">
+    <img src="/shoe7.jpg" class="w-100 h-90 transform translate-y-15 translate-x-10">
+    <img src="/shoe8.jpg" class="w-80 ">
+    <img src="/shoe9.jpg" class="w-100 h-90 transform translate-y-15 -translate-x-10">
+   </div>
+
+
+
+   <!-- TESTIMONIALS -->
+<div class="mt-5 mb-5 text-center text-4xl font-bold">TESTIMONIALS</div> 
+<div class="flex gap-10 relative justify-center mt-10">
+
+    <div class="tranform -translate-x-85 text-yellow-300">
+    <i class="fa-regular fa-star"></i>
+    <i class="fa-regular fa-star"></i>
+    <i class="fa-regular fa-star"></i>
+    <i class="fa-regular fa-star"></i>
+    <i class="fa-regular fa-star"></i>
+    </div>
+
+    <div class="flex text-yellow-300 tranform -translate-x-10 ">
+    <i class="fa-regular fa-star"></i>
+    <i class="fa-regular fa-star"></i>
+    <i class="fa-regular fa-star"></i>
+    <i class="fa-regular fa-star"></i>
+    <i class="fa-regular fa-star"></i>
+    </div>
+
+    <div class="tranform translate-x-55 text-yellow-300">
+    <i class="fa-regular fa-star"></i>
+    <i class="fa-regular fa-star"></i>
+    <i class="fa-regular fa-star"></i>
+    <i class="fa-regular fa-star"></i>
+    <i class="fa-regular fa-star"></i>  
+     </div>
+
+    
+</div>
+
+<!-- WHAT OUR CLIENTS SAY -->
+ <div class="flex gap-10 relative justify-center mt-5">
+        
+        <p class="transform -translate-x-15">"The quality is top-notch and the shoes <br>
+        are very comfortable.I love the designs."</p>
+        
+        <p>"Great shopping experience! Delivery was fast, <br>
+        and the customer service was very helpful."</p>
+           
+        <p class="transform translate-x-15">"Amazing products! I’ll definitely recommend to <br>
+            my friends and buy again."</p>           
+    </div>
+    
+    
+    <!-- images of clients -->
+    <div class="flex justify-center mt-4 items-center ">
+
+    <div class="flex flex tranform">
+    <img src="client1 (3).jpg" class="w-20 h-20  border rounded-full -translate-x-[18rem] ">
+    <div class="grid">
+    <p class="tranform -translate-x-[17.5rem] py-10">George Richard</p>
+    <p class="tranform -translate-x-[18rem] -mt-10 text-s text-gray-400">Software Engineer</p>
+    </div>
+    </div>
+
+    <div class="flex tranform">
+    <img src="client1 (1).jpg" class="w-20 h-20  border rounded-full tranform -translate-x-[7rem]">
+    <div class="grid">
+    <p class="tranform -translate-x-[6.5rem] py-10">Lindor Watson</p>
+    <p class="tranform -translate-x-[7rem] -mt-10 text-s text-gray-400">Student,Codetrain</p>
+    </div>
+    </div>
+
+
+    <div class="flex tranform translate">
+    <img src="client1 (2).jpg" class="w-20 h-20  border rounded-full tranform translate-x-[7rem] ">
+    <div class="grid">
+    <p class="tranform translate-x-[8rem] py-10 ">Bryan Gibbons</p>
+    <p class="tranform translate-x-[8.3rem] -mt-10 text-s text-gray-400">Gym Instructor</p>
+    </div>
+    </div>
+    
+    </div>
+
+<!-- < Newsletter Section -->
+<div class="flex gap-20 mt-20 px-10">
+    <div>
+    <img src="shoe11.jpg" class="w-150 h-110">
+    </div>
+
+
+<div class="bg-gray-100 border border-gray-600 w-150 h-110 flex flex-col items-center justify-center">
+  
+  <!-- Heading stretched across horizontally -->
+  <p class="text-4xl font-bold text-center w-full uppercase">
+    Our Newsletter
+  </p>
+  
+  <!-- Newsletter form -->
+  <form class="flex items-center justify-center mt-4 w-full h- max-w-md border rounded overflow-hidden">
+    <input 
+      type="email" 
+      name="email" 
+      placeholder="Enter your email"
+      class="flex-1 px-4 py-2 outline-none"
+    >
+    <button type="submit" class="bg-red-500 text-white px-4 py-2">
+      <i class="fa-solid fa-play"></i>
+    </button>
+  </form>
+</div>
+
+    
+</div>
+
+
+<footer>
+<div class="flex mt-4">
+     <p class="font-bold text-2xl px-[6rem] -pl-2 tranform translate-y-10 ">AIR FORCE</p>
+      <p class="font-bold text-1xl px-[10rem] -pl-2 tranform translate-y-10 ">About</p>
+      <p class="font-bold text-1xl px-[6rem] -pl-2 tranform translate-y-10 ">Company</p>
+       <p class="font-bold text-1xl px-[6rem] -pl-2 tranform translate-y-10 ">Support</p>
+</div>
+
+<div class="flex mt-10 gap-10">
+    <div class="tranform translate-x-[6rem]">
+    <p class="">Best quality sneakers at affordable prices.</p>
+    </div>
+
+
+    <div class="grid px-[8.8rem]">
+    <a href="#" class="hover:underline">About Us</a>
+    <a href="#" class="hover:underline">Features</a>
+    <a href="#" class="hover:underline">News</a>
+    <a href="#" class="hover:underline">Careers</a>
+    </div>
+
+    <div class="grid px-[3.5rem]">
+    <a href="#" class="hover:underline">Our Team</a>
+    <a href="#" class="hover:underline">Partner With Us</a>
+    <a href="#" class="hover:underline">FAQ</a>
+    </div>
+
+
+    <div class="grid px-[3.6rem]">
+    <a href="#" class="hover:underline">Account</a>
+    <a href="#" class="hover:underline" >Support Center</a>
+    <a href="#" class="hover:underline">Feedback</a>
+    <a href="#" class="hover:underline">Contact Us</a>
+    </div>
+</div>
+
+</footer>
+<div class="px-[35rem] mt-8 text-gray-400">@2025, All Rights Reserved</div>
+</body>
+</html>
+
+
+
